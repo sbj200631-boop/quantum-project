@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - FreshCutz</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+    <main class="simple-box">
+        <h1>Book a Barber</h1>
+
+        <label for="barber">Barber</label>
+        <select id="barber">
+            <option value="Samuel">Samuel</option>
+            <option value="Michael">Michael</option>
+            <option value="David">David</option>
+        </select>
+
+        <label for="date">Date</label>
+        <input type="date" id="date">
+
+        <p>Pick a time slot:</p>
+        <div id="slots" class="slots-row"></div>
+
+        <form id="book-form">
+            <label for="customer-name">Your Name</label>
+            <input type="text" id="customer-name" placeholder="Your name" required>
+            <button type="submit">Book Appointment</button>
+        </form>
+
+        <p id="status-msg"></p>
+    </main>
+</body>
+</html>

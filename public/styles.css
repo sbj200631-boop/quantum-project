@@ -510,3 +510,62 @@ section {
         padding: 12px;
     }
 }
+
+
+/* booking code section */
+.simple-box {
+    max-width: 480px;
+    margin: 100px auto 40px;
+    padding: 24px;
+    background: #151515;
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+.simple-box h1,
+.simple-box p,
+.simple-box label {
+    color: #fff;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.simple-box select,
+.simple-box input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 16px;
+    border-radius: 5px;
+    border: 1px solid #444;
+    background: #0b0b0b;
+    color: #fff;
+}
+
+.slots-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.slot {
+    padding: 10px;
+    font-size: 13px;
+    border-radius: 5px;
+}
+
+.slot.available {
+    background: #14532d;
+    color: #fff;
+}
+
+.slot.available.picked {
+    background: #ffd700;
+    color: #111;
+}
+
+.slot.booked {
+    background: #450a0a;
+    color: #fca5a5;
+    cursor: not-allowed;
+}
